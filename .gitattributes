@@ -1,0 +1,3 @@
+*.bat -text
+*.dm_13 binary
+*.sh text eol=lf
